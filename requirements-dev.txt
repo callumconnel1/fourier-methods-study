@@ -1,0 +1,8 @@
+-r requirements.txt
+pytest
+jupyterlab
+ipykernel
+cmake
+ninja
+build
+yfinance

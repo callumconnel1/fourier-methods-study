@@ -1,0 +1,39 @@
+
+# Python environments and generated files
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Editors
+.vscode/
+
+# C++ / CMake build output
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+*.o
+*.a
+*.so
+*.out
+
+# Downloaded and generated data
+data/raw/*
+!data/raw/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+
+# Generated results
+results/prices/*
+!results/prices/.gitkeep
+
+results/timings/*
+!results/timings/.gitkeep
+
+results/calibration/*
+!results/calibration/.gitkeep
