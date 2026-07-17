@@ -1,13 +1,21 @@
 #pragma once
 
 namespace pricing {
-
+    
 // Standard normal distribution
 [[nodiscard]] double normal_cdf(double x);
 [[nodiscard]] double standard_normal_pdf(double x);
 
 // Black–Scholes option pricing
 [[nodiscard]] double bs_call(
+    double S,
+    double K,
+    double r,
+    double sigma,
+    double tau
+);
+
+[[nodiscard]] double bs_bull(
     double S,
     double K,
     double r,
