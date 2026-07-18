@@ -4,6 +4,7 @@
 #include <cmath>
 #include <stdexcept>
 
+
 namespace pricing {
 
     double normal_cdf(double x){
