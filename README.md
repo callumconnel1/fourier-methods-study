@@ -25,8 +25,8 @@ Current milestone:
 - [x] Black--Scholes call and put pricing
 - [x] Black--Scholes Greeks
 - [x] Basic edge-case handling
-- [ ] Automated Black--Scholes validation suite
-- [ ] Heston characteristic function
+- [x] Automated Black--Scholes validation suite
+- [x] Heston characteristic function
 - [ ] Direct Heston quadrature
 - [ ] Carr--Madan direct inversion
 - [ ] Carr--Madan FFT
